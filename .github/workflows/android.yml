@@ -23,9 +23,11 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
         cache: gradle
-        gradle-wrapper-path: Nada_de_Novo_APK_projeto 2.0/android/gradle/wrapper/gradle-wrapper.properties
+        cache-dependency-path: Nada_de_Novo_APK_projeto 2.0/android/gradle/wrapper/gradle-wrapper.properties
     - name: Set up Android SDK
       uses: android-actions/setup-android@v3
+      with:
+        packages: platform-tools
     - name: Install Android SDK 34
       run: sdkmanager "platforms;android-34" "build-tools;34.0.0"
 
