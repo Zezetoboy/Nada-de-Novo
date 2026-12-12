@@ -1,0 +1,12 @@
+{
+	"appId": "com.nadadenovo.nodefront",
+	"appName": "Nada de Novo no Front",
+	"webDir": "www",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"backgroundColor": "#0f1a3a",
+		"allowMixedContent": false
+	}
+}

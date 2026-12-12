@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Nada de Novo no Front</string>
+    <string name="title_activity_main">Nada de Novo no Front</string>
+    <string name="package_name">com.nadadenovo.nodefront</string>
+    <string name="custom_url_scheme">com.nadadenovo.nodefront</string>
+</resources>
