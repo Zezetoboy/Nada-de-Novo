@@ -16,6 +16,12 @@ Este projeto já contém o jogo empacotado para Android (Capacitor). Para gerar 
    O arquivo fica em `android/app/build/outputs/apk/debug/app-debug.apk`.
 6. Copie o `app-debug.apk` para o celular e instale (é preciso permitir "instalar apps desconhecidos").
 
+## Gerar pelo GitHub Actions
+
+O workflow **Android CI** também pode gerar o APK: acesse **Actions > Android CI > Run workflow**.
+Quando a execução terminar, baixe o artefato `nada-de-novo-debug-apk`; ele contém o `app-debug.apk`.
+O workflow também executa automaticamente em pushes e pull requests para `main`.
+
 ## Observações
 - O APK gerado é de **depuração** (debug). Para publicar na Play Store, é preciso um APK/AAB
   **assinado** (Build > Generate Signed Bundle / APK) e um `targetSdk` atual, exigido pela loja.
