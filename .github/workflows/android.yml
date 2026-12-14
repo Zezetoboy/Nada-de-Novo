@@ -18,14 +18,14 @@ jobs:
       with:
         node-version: '22'
         cache: npm
-        cache-dependency-path: 'Nada_de_Novo_APK_projeto 3.0/package-lock.json'
+        cache-dependency-path: 'Nada_de_Novo_APK_projeto_0_4 atualizado/package-lock.json'
 
     - name: Install Capacitor dependencies
-      working-directory: 'Nada_de_Novo_APK_projeto 3.0'
+      working-directory: 'Nada_de_Novo_APK_projeto_0_4 atualizado'
       run: npm ci
 
     - name: Sync Capacitor Android project
-      working-directory: 'Nada_de_Novo_APK_projeto 3.0'
+      working-directory: 'Nada_de_Novo_APK_projeto_0_4 atualizado'
       run: npx cap sync android
 
     - name: Set up JDK 17
@@ -34,10 +34,10 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
         cache: gradle
-        cache-dependency-path: 'Nada_de_Novo_APK_projeto 3.0/android/*.gradle*'
+        cache-dependency-path: 'Nada_de_Novo_APK_projeto_0_4 atualizado/android/*.gradle*'
 
     - name: Build debug APK
-      working-directory: 'Nada_de_Novo_APK_projeto 3.0/android'
+      working-directory: 'Nada_de_Novo_APK_projeto_0_4 atualizado/android'
       run: |
         chmod +x gradlew
         ./gradlew assembleDebug
@@ -45,6 +45,6 @@ jobs:
     - name: Upload APK
       uses: actions/upload-artifact@v4
       with:
-        name: Nada de Novo APK projeto 3.0
-        path: Nada_de_Novo_APK_projeto 3.0/android/app/build/outputs/apk/debug/app-debug.apk
+        name: Nada de Novo APK projeto 0.4 atualizado
+        path: Nada_de_Novo_APK_projeto_0_4 atualizado/android/app/build/outputs/apk/debug/app-debug.apk
         if-no-files-found: error
